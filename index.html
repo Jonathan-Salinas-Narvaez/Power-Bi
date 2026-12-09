@@ -133,11 +133,11 @@ display: block;
 transform: scale(1.12);
 }
 
-/* Grid Principal: 4 Tarjetas en una línea superior */
+/* Grid Principal: 5 Tarjetas en una línea superior en pantallas anchas */
 .cards-grid {
 display: grid;
-grid-template-columns: repeat(4, 1fr);
-gap: 18px;
+grid-template-columns: repeat(5, 1fr);
+gap: 16px;
 align-items: start;
 }
 
@@ -145,7 +145,7 @@ align-items: start;
 .card {
 background: rgba(255, 255, 255, 0.96);
 border-radius: 16px;
-padding: 22px 20px;
+padding: 22px 18px;
 box-shadow: 0 6px 24px rgba(17, 24, 39, 0.06);
 border: 1px solid rgba(75, 40, 109, 0.09);
 transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
@@ -154,10 +154,11 @@ overflow: hidden;
 animation: cardEntrance 0.65s cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
 
-.cards-grid .card:nth-child(1) { animation-delay: 0.20s; }
-.cards-grid .card:nth-child(2) { animation-delay: 0.35s; }
-.cards-grid .card:nth-child(3) { animation-delay: 0.50s; }
-.cards-grid .card:nth-child(4) { animation-delay: 0.65s; }
+.cards-grid .card:nth-child(1) { animation-delay: 0.15s; }
+.cards-grid .card:nth-child(2) { animation-delay: 0.28s; }
+.cards-grid .card:nth-child(3) { animation-delay: 0.41s; }
+.cards-grid .card:nth-child(4) { animation-delay: 0.54s; }
+.cards-grid .card:nth-child(5) { animation-delay: 0.67s; }
 
 @keyframes cardEntrance {
 0% {
@@ -208,7 +209,7 @@ display: block;
 }
 
 .card h2 {
-font-size: 17px;
+font-size: 16.5px;
 font-weight: 700;
 color: #1F2937;
 margin-bottom: 8px;
@@ -375,13 +376,16 @@ background: var(--color-primario);
 background: #D1D5DB;
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 1360px) {
 .cards-grid {
-grid-template-columns: repeat(2, 1fr);
+grid-template-columns: repeat(3, 1fr);
 }
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 960px) {
+.cards-grid {
+grid-template-columns: repeat(2, 1fr);
+}
 .header {
 flex-direction: column;
 align-items: flex-start;
@@ -429,7 +433,7 @@ font-size: 14px;
 </div>
 </div>
 
-<!-- TARJETAS PRINCIPALES (4 EN UNA LÍNEA SUPERIOR) -->
+<!-- TARJETAS PRINCIPALES -->
 <div class="cards-grid">
 
 <!-- TARJETA 1: SEGUIMIENTO ONLINE RETAIL -->
@@ -546,6 +550,38 @@ font-size: 14px;
 </details>
 </div>
 
+<!-- TARJETA 5: GESTIÓN SEGUROS -->
+<div class="card">
+<div class="card-top-bar"></div>
+<div class="icon-box">
+<video src="https://cdn-icons-mp4.flaticon.com/512/13971/13971343.mp4" autoplay loop muted playsinline></video>
+</div>
+<h2>Gestión Seguros</h2>
+<p class="desc">Seguimiento comercial, colocación de pólizas y cumplimiento de metas de seguros.</p>
+<details>
+<summary>
+<span>Seleccionar Mes</span>
+<svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="6 9 12 15 18 9"></polyline>
+</svg>
+</summary>
+<div class="months-grid">
+<span class="month-link month-disabled">Enero</span>
+<span class="month-link month-disabled">Febrero</span>
+<span class="month-link month-disabled">Marzo</span>
+<span class="month-link month-disabled">Abril</span>
+<span class="month-link month-disabled">Mayo</span>
+<span class="month-link month-disabled">Junio</span>
+<span class="month-link month-disabled">Julio</span>
+<span class="month-link month-disabled">Agosto</span>
+<span class="month-link month-disabled">Septiembre</span>
+<span class="month-link month-disabled">Octubre</span>
+<span class="month-link month-disabled">Noviembre</span>
+<a href="https://jonathan-salinas-narvaez.github.io/Seguros-Diciembre/" target="_blank" rel="noopener noreferrer" class="month-link month-active">Diciembre</a>
+</div>
+</details>
+</div>
+
 </div>
 </div>
 
@@ -560,3 +596,4 @@ font-size: 14px;
 </div>
 </body>
 </html>
+```[cite: 1]
