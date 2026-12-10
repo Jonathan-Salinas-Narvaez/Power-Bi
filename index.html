@@ -82,7 +82,7 @@ justify-content: space-between;
 flex: 1;
 }
 
-/* Header Ejecutivo + Videos recortados arriba a la derecha */
+/* Header Ejecutivo + Logos arriba a la derecha */
 .header {
 display: flex;
 justify-content: space-between;
@@ -90,7 +90,7 @@ align-items: center;
 gap: 20px;
 background: rgba(255, 255, 255, 0.92);
 backdrop-filter: blur(8px);
-padding: 20px 28px;
+padding: 18px 26px;
 border-radius: 16px;
 box-shadow: 0 4px 20px rgba(75, 40, 109, 0.08);
 border-left: 6px solid var(--color-primario);
@@ -111,45 +111,32 @@ color: #6B7280;
 margin-top: 5px;
 }
 
+/* Contenedor de ambos logos en esquina superior derecha */
 .header-logos {
 display: flex;
 align-items: center;
-gap: 12px;
-flex-wrap: wrap;
+gap: 14px;
+flex-shrink: 0;
 }
 
-/* Video recortado en esquina superior derecha */
-.brand-logo-cut {
-width: 250px;
-max-width: 100%;
-height: 60px;
+.brand-logo-box {
+height: 76px;
 border-radius: 12px;
 overflow: hidden;
 border: 2px solid var(--color-primario);
 box-shadow: 0 4px 14px rgba(75, 40, 109, 0.22);
 background: #1E1E2F;
-flex-shrink: 0;
+display: flex;
+align-items: center;
+justify-content: center;
 }
 
-.brand-logo-cut video {
-width: 100%;
+.brand-logo-box video {
 height: 100%;
-object-fit: cover;
-object-position: center;
-display: block;
-transform: scale(1.12);
-}
-
-/* Ajuste específico para que el segundo video se vea completo */
-.brand-logo-seguros {
-width: 255px;
-background: #5A2483;
-}
-
-.brand-logo-seguros video {
+width: auto;
+max-width: 280px;
 object-fit: contain;
-object-position: center;
-transform: none;
+display: block;
 }
 
 /* Grid Principal: 5 Tarjetas en una línea superior en pantallas anchas */
@@ -401,13 +388,19 @@ grid-template-columns: repeat(3, 1fr);
 }
 }
 
-@media (max-width: 960px) {
-.cards-grid {
-grid-template-columns: repeat(2, 1fr);
-}
+@media (max-width: 1080px) {
 .header {
 flex-direction: column;
 align-items: flex-start;
+}
+.header-logos {
+flex-wrap: wrap;
+}
+}
+
+@media (max-width: 960px) {
+.cards-grid {
+grid-template-columns: repeat(2, 1fr);
 }
 }
 
@@ -423,6 +416,9 @@ font-size: 24px;
 }
 .header-title p {
 font-size: 14px;
+}
+.brand-logo-box {
+height: 64px;
 }
 }
 </style>
@@ -445,16 +441,18 @@ font-size: 14px;
 <p>Seleccione un módulo para acceder al tablero ejecutivo correspondiente</p>
 </div>
 <div class="header-logos">
-<div class="brand-logo-cut" title="Logo animado">
+<!-- Logo 1 -->
+<div class="brand-logo-box" title="Logo animado 1">
 <video autoplay loop muted playsinline preload="auto">
 <source src="./Screen_Recording_20261206_135304_Instagram.mp4" type="video/mp4" />
 <source src="https://raw.githubusercontent.com/Jonathan-Salinas-Narvaez/Seguimiento-Prueba/main/Screen_Recording_20261206_135304_Instagram.mp4" type="video/mp4" />
 </video>
 </div>
-<div class="brand-logo-cut brand-logo-seguros" title="Hay un seguro perfecto">
+<!-- Logo 2 -->
+<div class="brand-logo-box" title="Logo animado 2">
 <video autoplay loop muted playsinline preload="auto">
 <source src="./InShot_20261210_100936911.mp4" type="video/mp4" />
-<source src="https://raw.githubusercontent.com/Jonathan-Salinas-Narvaez/Seguimiento-Prueba/1aa7cc3519dbd302a49c12fc975d576443e5bc56/InShot_20261210_100936911.mp4" type="video/mp4" />
+<source src="https://raw.githubusercontent.com/Jonathan-Salinas-Narvaez/Seguimiento-Prueba/df88ef37f532116839cacf733b274347cd5ce967/InShot_20261210_100936911.mp4" type="video/mp4" />
 </video>
 </div>
 </div>
