@@ -140,6 +140,18 @@ display: block;
 transform: scale(1.12);
 }
 
+/* Ajuste específico para que el segundo video se vea completo */
+.brand-logo-seguros {
+width: 295px;
+background: #5A2483;
+}
+
+.brand-logo-seguros video {
+object-fit: contain;
+object-position: center;
+transform: none;
+}
+
 /* Grid Principal: 5 Tarjetas en una línea superior en pantallas anchas */
 .cards-grid {
 display: grid;
@@ -439,7 +451,7 @@ font-size: 14px;
 <source src="https://raw.githubusercontent.com/Jonathan-Salinas-Narvaez/Seguimiento-Prueba/main/Screen_Recording_20261206_135304_Instagram.mp4" type="video/mp4" />
 </video>
 </div>
-<div class="brand-logo-cut" title="Logo animado 2">
+<div class="brand-logo-cut brand-logo-seguros" title="Hay un seguro perfecto">
 <video autoplay loop muted playsinline preload="auto">
 <source src="./InShot_20261210_100936911.mp4" type="video/mp4" />
 <source src="https://raw.githubusercontent.com/Jonathan-Salinas-Narvaez/Seguimiento-Prueba/1aa7cc3519dbd302a49c12fc975d576443e5bc56/InShot_20261210_100936911.mp4" type="video/mp4" />
